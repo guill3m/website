@@ -1,13 +1,17 @@
 import cloudflare from '@astrojs/cloudflare'
 import mdx from '@astrojs/mdx'
+import react from '@astrojs/react'
 import sitemap from '@astrojs/sitemap'
+import { d1, r2 } from '@emdash-cms/cloudflare'
 import { defineConfig, envField } from 'astro/config'
+import emdash from 'emdash/astro'
 
 const site = 'https://www.guillemandreu.com'
 
 export default defineConfig({
 	adapter: cloudflare({
 		imageService: 'compile',
+		sessionKVBindingName: 'SESSION',
 	}),
 	build: {
 		inlineStylesheets: 'never',
@@ -36,7 +40,13 @@ export default defineConfig({
 		},
 	},
 	integrations: [
+		emdash({
+			mcp: false,
+			database: d1({ binding: 'CMS_DB' }),
+			storage: r2({ binding: 'MEDIA' }),
+		}),
 		mdx(),
+		react(),
 		sitemap({
 			lastmod: new Date(),
 			namespaces: {
@@ -89,7 +99,6 @@ export default defineConfig({
 		},
 	},
 	site,
-	trailingSlash: 'always',
 	vite: {
 		build: {
 			sourcemap: true,

@@ -1,16 +1,40 @@
 {
 	"$schema": "./node_modules/wrangler/config-schema.json",
 	"name": "website",
-	"main": "@astrojs/cloudflare/entrypoints/server",
-	"compatibility_date": "2026-06-16",
+	"main": "./src/worker.ts",
+	"compatibility_date": "2026-11-23",
+	"compatibility_flags": ["nodejs_compat"],
 	"assets": {
 		"binding": "ASSETS",
-		"directory": "./dist"
+		"directory": "./dist",
+		"not_found_handling": "404-page"
 	},
+	"d1_databases": [
+		{
+			"binding": "CMS_DB",
+			"database_name": "website-cms-db",
+			"database_id": "8109ac18-9615-47c3-babc-50181a4edc93"
+		}
+	],
+	"kv_namespaces": [
+		{
+			"binding": "SESSION",
+			"id": "916e1879c20d47e69dee6cc337c8bf47"
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "MEDIA",
+			"bucket_name": "website-media"
+		}
+	],
 	"secrets": {
-		"required": ["LASTFM_API_KEY"]
+		"required": ["EMDASH_ENCRYPTION_KEY", "LASTFM_API_KEY"]
 	},
 	"observability": {
+		"issues": {
+			"enabled": true
+		},
 		"logs": {
 			"enabled": true
 		},
@@ -19,7 +43,16 @@
 		}
 	},
 	"preview_urls": false,
+	"routes": [
+		{
+			"pattern": "www.guillemandreu.com",
+			"custom_domain": true
+		}
+	],
 	"send_metrics": false,
+	"triggers": {
+		"crons": ["* * * * *"]
+	},
 	"upload_source_maps": true,
 	"workers_dev": false
 }

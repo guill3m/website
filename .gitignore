@@ -1,7 +1,6 @@
 # logs
 logs
 *.log
-npm-debug.log*
 
 # dependencies
 node_modules/
@@ -11,12 +10,13 @@ dist/
 
 # generated types
 .astro/
+.emdash/*
+!.emdash/seed.json
+emdash-env.d.ts
+worker-configuration.d.ts
 
 # wrangler cache
 .wrangler/
-
-# wrnagler generated types
-worker-configuration.d.ts
 
 # environment variables
 .env

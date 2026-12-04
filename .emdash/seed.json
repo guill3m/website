@@ -1,0 +1,146 @@
+{
+	"$schema": "https://emdashcms.com/seed.schema.json",
+	"version": "1",
+	"settings": {
+		"title": "Guillem Andreu",
+		"tagline": "Design Systems | Accessibility | Web Platform",
+		"dateFormat": "MMMM d, yyyy",
+		"timezone": "Europe/Berlin",
+		"social": {
+			"github": "guill3m",
+			"linkedin": "guillemandreu"
+		}
+	},
+	"collections": [
+		{
+			"slug": "pages",
+			"label": "Pages",
+			"labelSingular": "Page",
+			"icon": "newspaper-clipping",
+			"supports": [
+				"drafts",
+				"revisions",
+				"search",
+				"seo"
+			],
+			"titleField": "title",
+			"fields": [
+				{
+					"slug": "title",
+					"label": "Title",
+					"type": "string",
+					"required": true,
+					"unique": true
+				},
+				{
+					"slug": "content",
+					"label": "Content",
+					"type": "portableText",
+					"required": false,
+					"unique": false
+				}
+			]
+		},
+		{
+			"slug": "projects",
+			"label": "Projects",
+			"labelSingular": "Project",
+			"urlPattern": "/work/{slug}/",
+			"icon": "presentation-chart",
+			"supports": [
+				"drafts",
+				"revisions",
+				"search",
+				"seo"
+			],
+			"commentsEnabled": false,
+			"titleField": "title",
+			"dateField": "date",
+			"fields": [
+				{
+					"slug": "featured",
+					"label": "Featured",
+					"type": "boolean",
+					"required": false,
+					"unique": false
+				},
+				{
+					"slug": "thumbnail",
+					"label": "Thumbnail",
+					"type": "image",
+					"required": true,
+					"unique": false,
+					"validation": {
+						"allowedMimeTypes": [
+							"image/png",
+							"image/jpeg",
+							"image/gif",
+							"image/webp",
+							"image/avif",
+							"image/bmp",
+							"image/jxl"
+						]
+					}
+				},
+				{
+					"slug": "title",
+					"label": "Title",
+					"type": "string",
+					"required": true,
+					"unique": true
+				},
+				{
+					"slug": "subtitle",
+					"label": "Subtitle",
+					"type": "string",
+					"required": true,
+					"unique": false
+				},
+				{
+					"slug": "date",
+					"label": "Date",
+					"type": "datetime",
+					"required": true,
+					"unique": false
+				},
+				{
+					"slug": "content",
+					"label": "Content",
+					"type": "portableText",
+					"required": true,
+					"unique": false
+				},
+				{
+					"slug": "images_layout",
+					"label": "Images Layout",
+					"type": "select",
+					"required": true,
+					"unique": false,
+					"validation": {
+						"options": [
+							"1 column",
+							"2 columns"
+						]
+					}
+				},
+				{
+					"slug": "images",
+					"label": "Images",
+					"type": "repeater",
+					"required": true,
+					"unique": false,
+					"validation": {
+						"subFields": [
+							{
+								"slug": "image",
+								"type": "image",
+								"label": "Image"
+							}
+						],
+						"minItems": 1
+					}
+				}
+			]
+		}
+	]
+}

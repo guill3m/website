@@ -1,6 +1,9 @@
 {
 	"extends": "astro/tsconfigs/strictest",
 	"compilerOptions": {
-		"exactOptionalPropertyTypes": false
+		"exactOptionalPropertyTypes": false,
+		"paths": {
+			"@emdash-cms/types": ["./.emdash/types.ts"]
+		}
 	}
 }

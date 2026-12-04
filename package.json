@@ -12,22 +12,27 @@
 		"test": "vitest"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "^14.4.9",
+		"@astrojs/cloudflare": "^14.4.10",
 		"@astrojs/mdx": "^8.1.6",
-		"@astrojs/sitemap": "^3.7.6",
+		"@astrojs/react": "^7.1.9",
+		"@astrojs/sitemap": "^3.7.7",
+		"@emdash-cms/cloudflare": "^1.7.0",
 		"@guill3m/fonts": "1.1.0",
-		"astro": "^7.4.13",
+		"astro": "^7.4.14",
 		"cheerio": "^1.2.0",
-		"ohash": "^2.0.12"
+		"emdash": "^1.7.0",
+		"ohash": "^2.0.12",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1"
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
-		"@biomejs/biome": "^2.6.9",
+		"@biomejs/biome": "^2.6.10",
 		"@vitest/coverage-v8": "^5.1.2",
 		"sass": "^1.108.2",
 		"schema-dts": "^2.1.0",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.2",
-		"wrangler": "^4.169.1"
+		"wrangler": "^4.171.0"
 	}
 }

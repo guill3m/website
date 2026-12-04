@@ -1,13 +1,15 @@
 {
-	"$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
+	"$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
 	"files": {
 		"includes": [
 			"**",
 			"!**/.astro/*",
+			"!**/.emdash/*",
 			"!!**/.vscode/*",
 			"!!**/.wrangler/*",
 			"!!**/dist/*",
 			"!**/public/*",
+			"!**/emdash-env.d.ts",
 			"!**/worker-configuration.d.ts"
 		]
 	},
