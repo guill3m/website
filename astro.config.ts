@@ -9,6 +9,9 @@ export default defineConfig({
 	adapter: cloudflare({
 		imageService: 'compile',
 	}),
+	build: {
+		inlineStylesheets: 'never',
+	},
 	env: {
 		schema: {
 			LASTFM_API_KEY: envField.string({

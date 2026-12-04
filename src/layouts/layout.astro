@@ -44,6 +44,7 @@ const { title, meta, lang = 'en' } = Astro.props
 		<meta content="nopin" name="pinterest" />
 		<meta content={Astro.generator} name="generator" />
 		<link blocking="render" href="#main" rel="expect" />
+		<link href="/layers.css" rel="stylesheet" />
 		<slot name="head-meta" />
 		{UMAMI_ANALYTICS_HOST && UMAMI_ANALYTICS_ID && UMAMI_ANALYTICS_SCRIPT && (
 			<script
