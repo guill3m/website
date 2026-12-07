@@ -11,6 +11,7 @@
         "@astrojs/sitemap": "^3.7.7",
         "@emdash-cms/cloudflare": "^1.7.0",
         "@guill3m/fonts": "1.1.0",
+        "@guill3m/text-blocks": "workspace:*",
         "astro": "^7.4.14",
         "cheerio": "^1.2.0",
         "emdash": "^1.7.0",
@@ -27,6 +28,13 @@
         "typescript": "^6.0.3",
         "vitest": "^5.1.2",
         "wrangler": "^4.171.0",
+      },
+    },
+    "packages/text-blocks": {
+      "name": "@guill3m/text-blocks",
+      "version": "0.1.0",
+      "peerDependencies": {
+        "emdash": "^1",
       },
     },
   },
@@ -344,6 +352,8 @@
     "@floating-ui/utils": ["@floating-ui/utils@0.2.12", "", {}, "sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww=="],
 
     "@guill3m/fonts": ["@guill3m/fonts@1.1.0", "https://npm.pkg.github.com/download/@guill3m/fonts/1.1.0/a2ee26d6afe049ca95dbbedf8dca68a70e748fd6", {}, "sha512-EukkEqYJasvIEgRKE02J9FoLYecQ+tj2+jByjW+EDE3FflCRQbiP4VRb5THS2A3iy5HBbDeyh0P2yO5+F5AE9A=="],
+
+    "@guill3m/text-blocks": ["@guill3m/text-blocks@workspace:packages/text-blocks"],
 
     "@hono/node-server": ["@hono/node-server@2.1.11", "", { "peerDependencies": { "hono": "^4 || ^5.0.0-0" } }, "sha512-KzKz9vl4vvr1vgLHamj+g5uonbrj5NwAdO3yzOS6cd2HjALVeOgTgeZOyAzNxejbkfOOPIcvuf/Tg8l1pEFLog=="],
 

@@ -1,0 +1,46 @@
+import { definePlugin, type PluginDescriptor } from 'emdash'
+import { name as entrypoint, version } from './package.json'
+
+const id = 'text-blocks'
+
+export function textBlocksPlugin(): PluginDescriptor {
+	return {
+		id,
+		version,
+		format: 'native',
+		entrypoint,
+		componentsEntry: `${entrypoint}/components`,
+	}
+}
+
+export function createPlugin() {
+	return definePlugin({
+		id,
+		version,
+		admin: {
+			editorActions: [],
+			portableTextBlocks: [
+				{
+					type: 'callout',
+					label: 'Callout',
+					icon: 'text-indent',
+					description: 'Highlight supporting information',
+					category: 'Advanced',
+					fields: [
+						{
+							type: 'text_input',
+							action_id: 'title',
+							label: 'Title',
+						},
+						{
+							type: 'text_input',
+							action_id: 'body',
+							label: 'Body',
+							multiline: true,
+						},
+					],
+				},
+			],
+		},
+	})
+}

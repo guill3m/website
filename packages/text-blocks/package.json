@@ -1,0 +1,9 @@
+{
+	"name": "@guill3m/text-blocks",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"peerDependencies": {
+		"emdash": "^1"
+	}
+}

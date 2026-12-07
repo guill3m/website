@@ -2,6 +2,9 @@
 	"name": "website",
 	"version": "4.5.0",
 	"private": true,
+	"workspaces": [
+		"packages/*"
+	],
 	"scripts": {
 		"astro": "astro",
 		"build": "bun run lint && astro build",
@@ -18,6 +21,7 @@
 		"@astrojs/sitemap": "^3.7.7",
 		"@emdash-cms/cloudflare": "^1.7.0",
 		"@guill3m/fonts": "1.1.0",
+		"@guill3m/text-blocks": "workspace:*",
 		"astro": "^7.4.14",
 		"cheerio": "^1.2.0",
 		"emdash": "^1.7.0",

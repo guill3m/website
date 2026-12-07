@@ -1,0 +1,51 @@
+---
+interface Props {
+	node: {
+		_key: string
+		_type: 'callout'
+		body: string
+		title: string
+	}
+}
+
+const { _key, title, body } = Astro.props.node
+---
+
+<aside aria-labelledby={_key} class="callout">
+	<p class="title" id={_key}>{title}</p>
+	<p>{body}</p>
+</aside>
+
+<style lang="scss">
+	@layer component {
+		.callout {
+			background-color: var(--color-background-dark);
+			border-inline-start: var(--spacing) solid var(--color-primary-dark);
+			border-radius: var(--spacing);
+			font-family: var(--font-stack-serif);
+			font-size: 1.125rem;
+			font-weight: 300;
+			padding: var(--margin-small);
+			margin-block: var(--margin-small);
+
+			> :global(:is(p, ol, ul)):last-child {
+				margin-block-end: 0;
+			}
+
+			:global(li + li) {
+				margin-block-start: var(--margin-extrasmall);
+			}
+
+			:global(li)::marker {
+				color: var(--color-primary-dark);
+			}
+		}
+
+		.title {
+			color: var(--color-primary-dark);
+			font-size: 1.25rem;
+			font-weight: 700;
+			margin-block-start: 0;
+		}
+	}
+</style>

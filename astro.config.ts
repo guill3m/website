@@ -3,6 +3,7 @@ import mdx from '@astrojs/mdx'
 import react from '@astrojs/react'
 import sitemap from '@astrojs/sitemap'
 import { d1, r2 } from '@emdash-cms/cloudflare'
+import { textBlocksPlugin } from '@guill3m/text-blocks'
 import { defineConfig, envField } from 'astro/config'
 import emdash from 'emdash/astro'
 
@@ -44,6 +45,7 @@ export default defineConfig({
 			mcp: false,
 			database: d1({ binding: 'CMS_DB' }),
 			storage: r2({ binding: 'MEDIA' }),
+			plugins: [textBlocksPlugin()],
 		}),
 		mdx(),
 		react(),
