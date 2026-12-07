@@ -6,6 +6,8 @@ import { components } from '../../helpers/mdx-components'
 import siteMetadata from '../../helpers/site-metadata'
 import Layout from '../../layouts/layout.astro'
 
+export const prerender = true
+
 export const getStaticPaths = (async () => {
 	const projects = await getCollection('project')
 	return projects.map((project) => ({

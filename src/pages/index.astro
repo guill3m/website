@@ -12,6 +12,8 @@ import LastfmTracks from '../islands/lastfm-tracks.astro'
 import Layout from '../layouts/layout.astro'
 import { blockText } from '../utils/random'
 
+export const prerender = true
+
 const site = Astro.site?.toString()
 
 const title = 'Guillem Andreu - Web Developer and Designer'

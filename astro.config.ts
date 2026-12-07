@@ -10,6 +10,7 @@ import emdash from 'emdash/astro'
 const site = 'https://www.guillemandreu.com'
 
 export default defineConfig({
+	output: 'server',
 	adapter: cloudflare({
 		imageService: 'compile',
 		sessionKVBindingName: 'SESSION',
