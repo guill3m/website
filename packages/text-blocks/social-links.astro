@@ -1,0 +1,55 @@
+---
+import Link from '../../src/components/link.astro'
+import SocialIcon from '../../src/components/social-icon.astro'
+
+interface SocialLink {
+	href: string
+	label: string
+	platform: 'bluesky' | 'github' | 'lastfm' | 'linkedin'
+}
+
+interface Props {
+	node: {
+		_type: 'social_links'
+		links: SocialLink[]
+	}
+}
+
+const { links } = Astro.props.node
+---
+
+<ul class="social-links">
+	{links.map((link) => (
+		<li>
+			<Link href={link.href}>
+				<SocialIcon platform={link.platform} /> {link.label}
+			</Link>
+		</li>
+	))}
+</ul>
+
+<style lang="scss">
+	@layer component {
+		.callout {
+			background-color: var(--color-background-dark);
+			border-inline-start: var(--spacing) solid var(--color-primary-dark);
+			border-radius: var(--spacing);
+			font-family: var(--font-stack-serif);
+			font-size: 1.125rem;
+			font-weight: 300;
+			padding: var(--margin-small);
+			margin-block: var(--margin-small);
+
+			> p {
+				margin-block: 0;
+			}
+		}
+
+		.title {
+			color: var(--color-primary-dark);
+			font-size: 1.25rem;
+			font-weight: 700;
+			margin-block-start: 0;
+		}
+	}
+</style>

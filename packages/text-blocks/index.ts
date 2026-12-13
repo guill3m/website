@@ -23,7 +23,6 @@ export function createPlugin() {
 				{
 					type: 'callout',
 					label: 'Callout',
-					icon: 'text-indent',
 					description: 'Highlight supporting information',
 					category: 'Advanced',
 					fields: [
@@ -37,6 +36,42 @@ export function createPlugin() {
 							action_id: 'body',
 							label: 'Body',
 							multiline: true,
+						},
+					],
+				},
+				{
+					type: 'social_links',
+					label: 'Social Links',
+					description: 'List of social links',
+					category: 'Advanced',
+					fields: [
+						{
+							type: 'repeater',
+							action_id: 'links',
+							label: 'Social Links',
+							fields: [
+								{
+									type: 'select',
+									action_id: 'platform',
+									label: 'Platform',
+									options: [
+										{ label: 'Bluesky', value: 'bluesky' },
+										{ label: 'GitHub', value: 'github' },
+										{ label: 'Last.fm', value: 'lastfm' },
+										{ label: 'LinkedIn', value: 'linkedin' },
+									],
+								},
+								{
+									type: 'text_input',
+									action_id: 'label',
+									label: 'Label',
+								},
+								{
+									type: 'text_input',
+									action_id: 'href',
+									label: 'HREF',
+								},
+							],
 						},
 					],
 				},
