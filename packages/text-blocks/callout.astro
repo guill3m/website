@@ -12,8 +12,7 @@ const { _key, title, body } = Astro.props.node
 ---
 
 <aside aria-labelledby={_key} class="callout">
-	<p class="title" id={_key}>{title}</p>
-	<p>{body}</p>
+	<p><span class="title" id={_key}>{title}</span> {body}</p>
 </aside>
 
 <style lang="scss">
@@ -28,16 +27,8 @@ const { _key, title, body } = Astro.props.node
 			padding: var(--margin-small);
 			margin-block: var(--margin-small);
 
-			> :global(:is(p, ol, ul)):last-child {
-				margin-block-end: 0;
-			}
-
-			:global(li + li) {
-				margin-block-start: var(--margin-extrasmall);
-			}
-
-			:global(li)::marker {
-				color: var(--color-primary-dark);
+			> p {
+				margin-block: 0;
 			}
 		}
 
