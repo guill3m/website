@@ -15,28 +15,28 @@
 		"test": "vitest"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "^14.4.10",
-		"@astrojs/mdx": "^8.1.6",
-		"@astrojs/react": "^7.1.9",
-		"@astrojs/sitemap": "^3.7.7",
-		"@emdash-cms/cloudflare": "^1.7.0",
+		"@astrojs/cloudflare": "^14.4.11",
+		"@astrojs/mdx": "^8.2.0",
+		"@astrojs/react": "^7.1.10",
+		"@astrojs/sitemap": "^3.7.8",
+		"@emdash-cms/cloudflare": "^1.7.1",
 		"@guill3m/fonts": "1.1.0",
 		"@guill3m/text-blocks": "workspace:*",
-		"astro": "^7.4.14",
+		"astro": "^7.5.1",
 		"cheerio": "^1.2.0",
-		"emdash": "^1.7.0",
+		"emdash": "^1.7.1",
 		"ohash": "^2.0.12",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1"
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
-		"@biomejs/biome": "^2.6.10",
+		"@biomejs/biome": "^2.6.11",
 		"@vitest/coverage-v8": "^5.1.2",
-		"sass": "^1.108.2",
+		"sass": "^1.109.0",
 		"schema-dts": "^2.1.0",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.2",
-		"wrangler": "^4.171.0"
+		"wrangler": "^4.173.1"
 	}
 }
