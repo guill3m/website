@@ -6,6 +6,7 @@ import { d1, r2 } from '@emdash-cms/cloudflare'
 import { textBlocksPlugin } from '@guill3m/text-blocks'
 import { defineConfig, envField } from 'astro/config'
 import emdash from 'emdash/astro'
+import icon from './src/assets/icon.svg'
 
 const site = 'https://www.guillemandreu.com'
 
@@ -43,10 +44,12 @@ export default defineConfig({
 	},
 	integrations: [
 		emdash({
+			admin: { logo: icon.toString() },
 			mcp: false,
 			database: d1({ binding: 'CMS_DB' }),
 			storage: r2({ binding: 'MEDIA' }),
 			plugins: [textBlocksPlugin()],
+			siteUrl: site,
 		}),
 		mdx(),
 		react(),
