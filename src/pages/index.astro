@@ -14,7 +14,7 @@ import { blockText } from '../utils/random'
 
 export const prerender = true
 
-const site = Astro.site?.toString()
+const site = String(Astro.site?.toString())
 
 const title = 'Guillem Andreu - Web Developer and Designer'
 const description =
@@ -33,6 +33,7 @@ const jsonLd: WithContext<WebSite> = {
 		alternateName: 'en',
 	},
 	author: {
+		'@id': 'https://www.guillemandreu.com/about/',
 		'@type': 'Person',
 		name: siteMetadata.author.name,
 		url: site,

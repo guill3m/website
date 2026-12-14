@@ -34,6 +34,7 @@ const jsonLd: WithContext<CreativeWork> = {
 		url: new URL(project.data.thumbnail.src, Astro.url).toString(),
 	},
 	author: {
+		'@id': 'https://www.guillemandreu.com/about/',
 		'@type': 'Person',
 		name: siteMetadata.author.name,
 		url: site,

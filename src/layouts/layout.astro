@@ -19,7 +19,7 @@ import siteMetadata from '../helpers/site-metadata.ts'
 interface Props {
 	children: JsxChild | JsxChild[]
 	lang?: HTMLAttributes<'html'>['lang']
-	meta?: PageMetadata
+	meta?: PageMetadata | undefined
 	title: string
 }
 
