@@ -16,6 +16,7 @@
 			"slug": "pages",
 			"label": "Pages",
 			"labelSingular": "Page",
+			"urlPattern": "/{slug}/",
 			"icon": "newspaper-clipping",
 			"supports": [
 				"drafts",
