@@ -4,6 +4,9 @@
 		"includes": [
 			"**",
 			"!**/.astro/*",
+			"!**/.cloudflare/*",
+			"!!**/.cloudflare/output/*",
+			"!!**/.cloudflare/state/*",
 			"!**/.emdash/*",
 			"!!**/.vscode/*",
 			"!!**/.wrangler/*",

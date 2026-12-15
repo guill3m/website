@@ -8,14 +8,16 @@
 	"scripts": {
 		"astro": "astro",
 		"build": "bun run lint && astro build",
+		"deploy": "cf deploy",
 		"dev": "astro dev",
 		"format": "biome check --write",
-		"lint": "wrangler types && biome check && astro check",
+		"lint": "bun run types && biome check && astro check",
 		"preview": "astro preview",
-		"test": "vitest"
+		"test": "vitest",
+		"types": "astro sync && cf workers types"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "^14.4.11",
+		"@astrojs/cloudflare": "^15.0.0",
 		"@astrojs/mdx": "^8.2.0",
 		"@astrojs/react": "^7.1.10",
 		"@astrojs/sitemap": "^3.7.8",
@@ -32,11 +34,12 @@
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
 		"@biomejs/biome": "^2.6.11",
+		"@cloudflare/vite-plugin": "^2.0.0",
 		"@vitest/coverage-v8": "^5.1.2",
+		"cf": "^1.1.0",
 		"sass": "^1.109.0",
 		"schema-dts": "^2.1.0",
 		"typescript": "^6.0.3",
-		"vitest": "^5.1.2",
-		"wrangler": "^4.173.1"
+		"vitest": "^5.1.2"
 	}
 }
