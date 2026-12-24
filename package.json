@@ -9,7 +9,7 @@
 	"scripts": {
 		"astro": "astro",
 		"build": "bun run lint && astro build",
-		"deploy": "cf deploy",
+		"deploy": "cf deploy --prebuilt",
 		"dev": "astro dev",
 		"format": "biome check --write",
 		"lint": "bun run types && biome check && astro check",
