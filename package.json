@@ -2,6 +2,7 @@
 	"name": "website",
 	"version": "4.5.0",
 	"private": true,
+	"type": "module",
 	"workspaces": [
 		"packages/*"
 	],
@@ -18,13 +19,13 @@
 	},
 	"dependencies": {
 		"@astrojs/cloudflare": "^15.0.0",
-		"@astrojs/mdx": "^8.2.0",
-		"@astrojs/react": "^7.1.10",
+		"@astrojs/mdx": "^8.2.1",
+		"@astrojs/react": "^7.1.11",
 		"@astrojs/sitemap": "^3.7.8",
 		"@emdash-cms/cloudflare": "^1.8.0",
 		"@guill3m/fonts": "1.1.0",
 		"@guill3m/text-blocks": "workspace:*",
-		"astro": "^7.5.1",
+		"astro": "^7.5.3",
 		"cheerio": "^1.2.0",
 		"emdash": "^1.8.0",
 		"ohash": "^2.0.12",
@@ -33,11 +34,11 @@
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
-		"@biomejs/biome": "^2.6.11",
-		"@cloudflare/vite-plugin": "^2.0.0",
+		"@biomejs/biome": "^2.6.12",
+		"@cloudflare/vite-plugin": "^2.2.3",
 		"@vitest/coverage-v8": "^5.1.2",
-		"cf": "^1.1.0",
-		"sass": "^1.109.0",
+		"cf": "^1.4.0",
+		"sass": "^2.3.0",
 		"schema-dts": "^2.1.0",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.2"
